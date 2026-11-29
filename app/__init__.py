@@ -1,0 +1,1 @@
+"""ProductHub PIM application package."""
