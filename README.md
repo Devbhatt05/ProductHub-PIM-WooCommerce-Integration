@@ -147,3 +147,10 @@ ProductHub_PIM/
 - Do not upload or send Consumer Keys or Consumer Secrets in screenshots, source code, or chat messages.
 - The application is intended as a local hackathon/demo project. Do not expose the development server publicly without adding authentication, authorization, HTTPS, and production configuration.
 - Local product records are stored in `producthub.db`, which is generated when the application first runs and is excluded from the source ZIP.
+## Hack-AI-thon Video Presentations
+
+### 1. Planning Presentation
+[Watch Planning Video](https://drive.google.com/file/d/1sOIeDeREar6dorwJePEQrITmO-HEaydJ/view?usp=drivesdk)
+
+### 2. Final Result Presentation
+[Watch Result Video](https://drive.google.com/file/d/1KL0qO9e2Y5lKiLXvpLmvun-7jDZEXkvq/view?usp=drivesdk)
